@@ -5,9 +5,9 @@ Welcome to the myHexoSite wiki!
 
 ## set
 
-git config --global https.proxy http://127.0.0.1:1080
+git config --global https.proxy http://10.160.9.61:7088
 
-git config --global https.proxy https://127.0.0.1:1080
+git config --global https.proxy http://10.160.9.61:7088
 
 ## unset
 
