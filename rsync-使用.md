@@ -3,6 +3,8 @@
 ## 下载并显示进度
 rsync -av --progress t01/demo.zip t02/
 
+如果只想同步源目录source里面的内容到目标目录destination，则需要在源目录后面加上斜杠。
+
 # links
 
 http://www.ruanyifeng.com/blog/2020/08/rsync.html
