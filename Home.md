@@ -1,5 +1,6 @@
 # 主页
 
+[[rsync 使用]]
 
 # Git set proxy
 
