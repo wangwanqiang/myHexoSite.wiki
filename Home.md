@@ -2,15 +2,20 @@
 
 [[rsync 使用]]
 
+[[Linux FIFO]]
+
+
+## 备忘
+
 # Git set proxy
 
-## set
+#### set
 
 git config --global https.proxy http://10.160.9.61:7088
 
 git config --global https.proxy http://10.160.9.61:7088
 
-## unset
+#### unset
 
 git config --global --unset http.proxy
 
