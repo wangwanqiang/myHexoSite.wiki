@@ -1,5 +1,6 @@
 Welcome to the myHexoSite wiki!
 
+[rsync 使用](rsync 使用)
 
 # Git set proxy
 
